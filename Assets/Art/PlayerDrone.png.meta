@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: ca85fa6da665d408b94504b2ad1962be
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1393943394503158786
+    second: PlayerDrone_0
+  - first:
+      213: 1707773279014349954
+    second: PlayerDrone_1
+  - first:
+      213: -4195858709752900327
+    second: PlayerDrone_2
+  - first:
+      213: 4806590905414564532
+    second: PlayerDrone_3
+  - first:
+      213: -733169933145915146
+    second: PlayerDrone_4
+  - first:
+      213: 3459198570963206036
+    second: PlayerDrone_5
+  - first:
+      213: 5811987169077770613
+    second: PlayerDrone_6
+  - first:
+      213: -4082430177474705049
+    second: PlayerDrone_7
+  - first:
+      213: 1531867542906513036
+    second: PlayerDrone_8
+  - first:
+      213: 2728766199433377375
+    second: PlayerDrone_9
+  - first:
+      213: -433700535638278900
+    second: PlayerDrone_10
+  - first:
+      213: -8848286606631759062
+    second: PlayerDrone_11
+  - first:
+      213: -700149390153683969
+    second: PlayerDrone_12
+  - first:
+      213: 5622004269472332415
+    second: PlayerDrone_13
+  - first:
+      213: -274439437290599590
+    second: PlayerDrone_14
+  - first:
+      213: -7150081763948654293
+    second: PlayerDrone_15
+  - first:
+      213: 3336862711552037062
+    second: PlayerDrone_16
+  - first:
+      213: 2000725974178637859
+    second: PlayerDrone_17
+  - first:
+      213: -7286834681004635803
+    second: PlayerDrone_18
+  - first:
+      213: 2850868396907926304
+    second: PlayerDrone_19
+  - first:
+      213: 2526745240179945001
+    second: PlayerDrone_20
+  - first:
+      213: -311775221336512826
+    second: PlayerDrone_21
+  - first:
+      213: 4120908524550571980
+    second: PlayerDrone_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PlayerDrone_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1519
+        height: 942
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef313ad3ed7b7ace0800000000000000
+      internalID: -1393943394503158786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerDrone_1
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 928
+        width: 89
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ced84cfba33b710800000000000000
+      internalID: 1707773279014349954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerDrone_2
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 927
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915137debb055c5c0800000000000000
+      internalID: -4195858709752900327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerDrone_3
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 929
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4babbd946f074b240800000000000000
+      internalID: 4806590905414564532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerDrone_4
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 897
+        width: 85
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f047de84d143d5f0800000000000000
+      internalID: -733169933145915146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerDrone_5
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 871
+        width: 313
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ffccdc5ca810030800000000000000
+      internalID: 3459198570963206036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerDrone_6
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 895
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579320c798358a050800000000000000
+      internalID: 5811987169077770613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerDrone_7
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 894
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769094b126b4857c0800000000000000
+      internalID: -4082430177474705049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerDrone_8
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 854
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c86a4e10a69424510800000000000000
+      internalID: 1531867542906513036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerDrone_9
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 849
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f56b15896668ed520800000000000000
+      internalID: 2728766199433377375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerDrone_10
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 855
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d326229af2bf9f0800000000000000
+      internalID: -433700535638278900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerDrone_11
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 855
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a231ed42632943580800000000000000
+      internalID: -8848286606631759062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerDrone_12
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 863
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffbee26d6d19846f0800000000000000
+      internalID: -700149390153683969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerDrone_13
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 271
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ab0afa81f550e40800000000000000
+      internalID: 5622004269472332415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerDrone_14
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 277
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b8feb29cef03cf0800000000000000
+      internalID: -274439437290599590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerDrone_15
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 126
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2197d8b48ec5cc90800000000000000
+      internalID: -7150081763948654293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerDrone_16
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 141
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c05e4ae4faee4e20800000000000000
+      internalID: 3336862711552037062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerDrone_17
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 131
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 328a0d75ca104cb10800000000000000
+      internalID: 2000725974178637859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerDrone_18
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 117
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 569c8b50776ffda90800000000000000
+      internalID: -7286834681004635803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerDrone_19
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 111
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0239513d3b1509720800000000000000
+      internalID: 2850868396907926304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerDrone_20
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 71
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ea5de986dc01320800000000000000
+      internalID: 2526745240179945001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerDrone_21
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 42
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6e77a861a5cabf0800000000000000
+      internalID: -311775221336512826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerDrone_22
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 23
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc747b53878603930800000000000000
+      internalID: 4120908524550571980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PlayerDrone_0: -1393943394503158786
+      PlayerDrone_1: 1707773279014349954
+      PlayerDrone_10: -433700535638278900
+      PlayerDrone_11: -8848286606631759062
+      PlayerDrone_12: -700149390153683969
+      PlayerDrone_13: 5622004269472332415
+      PlayerDrone_14: -274439437290599590
+      PlayerDrone_15: -7150081763948654293
+      PlayerDrone_16: 3336862711552037062
+      PlayerDrone_17: 2000725974178637859
+      PlayerDrone_18: -7286834681004635803
+      PlayerDrone_19: 2850868396907926304
+      PlayerDrone_2: -4195858709752900327
+      PlayerDrone_20: 2526745240179945001
+      PlayerDrone_21: -311775221336512826
+      PlayerDrone_22: 4120908524550571980
+      PlayerDrone_3: 4806590905414564532
+      PlayerDrone_4: -733169933145915146
+      PlayerDrone_5: 3459198570963206036
+      PlayerDrone_6: 5811987169077770613
+      PlayerDrone_7: -4082430177474705049
+      PlayerDrone_8: 1531867542906513036
+      PlayerDrone_9: 2728766199433377375
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

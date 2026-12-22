@@ -1,0 +1,80 @@
+using UnityEditor;
+using UnityEditor.Animations;
+using UnityEngine;
+
+public static class BuildDroneAnimation
+{
+    private const string Folder = "Assets/DroneAnimation";
+    [MenuItem("Tools/Arena/Build Drone Animation")]
+    private static void Build()
+    {
+        GameObject drone = Selection.activeObject as GameObject;
+        if (drone == null || !PrefabUtility.IsPartOfPrefabAsset(drone) ||
+            !drone.TryGetComponent<SpriteRenderer>(out var body) || body.sprite == null)
+        {
+            EditorUtility.DisplayDialog("Drone", "Select the Drone prefab in Project.", "OK");
+            return;
+        }
+        string controllerPath = Folder + "/Drone.controller";
+        if (AssetDatabase.LoadAssetAtPath<AnimatorController>(controllerPath) != null)
+        {
+            EditorGUIUtility.PingObject(AssetDatabase.LoadAssetAtPath<AnimatorController>(controllerPath));
+            return;
+        }
+
+        Sprite[] frames = new Sprite[6];
+        for (int i = 0; i < frames.Length; i++)
+        {
+            string path = Folder + "/Frames/Drone" + i + ".png";
+            var importer = AssetImporter.GetAtPath(path) as TextureImporter;
+            if (importer == null) { Debug.LogError("Missing: " + path); return; }
+            importer.textureType = TextureImporterType.Sprite;
+            importer.spriteImportMode = SpriteImportMode.Single;
+            importer.spritePixelsPerUnit = 475f / (body.sprite.bounds.size.x * 0.92f);
+            var settings = new TextureImporterSettings();
+            importer.ReadTextureSettings(settings);
+            settings.spriteAlignment = (int)SpriteAlignment.Custom;
+            settings.spritePivot = new Vector2(0.5f, 0.5f);
+            importer.SetTextureSettings(settings);
+            importer.filterMode = FilterMode.Point;
+            importer.textureCompression = TextureImporterCompression.Uncompressed;
+            importer.mipmapEnabled = false;
+            importer.SaveAndReimport();
+            frames[i] = AssetDatabase.LoadAssetAtPath<Sprite>(path);
+        }
+
+        var idle = Clip("Hover", true, frames, 0, 1, 2, 1);
+        var walk = Clip("Fly", true, frames, 0, 1, 2, 1);
+        var strike = Clip("Fire", false, frames, 3, 4, 5, 1);
+        var controller = AnimatorController.CreateAnimatorControllerAtPath(controllerPath);
+        controller.AddParameter("Walking", AnimatorControllerParameterType.Bool);
+        var sm = controller.layers[0].stateMachine;
+        var a = sm.AddState("Idle"); a.motion = idle;
+        var b = sm.AddState("Walk"); b.motion = walk;
+        var c = sm.AddState("Strike"); c.motion = strike;
+        sm.defaultState = a;
+        var start = a.AddTransition(b); start.hasExitTime = false; start.duration = 0;
+        start.AddCondition(AnimatorConditionMode.If, 0, "Walking");
+        var stop = b.AddTransition(a); stop.hasExitTime = false; stop.duration = 0;
+        stop.AddCondition(AnimatorConditionMode.IfNot, 0, "Walking");
+        var recover = c.AddTransition(a); recover.hasExitTime = true;
+        recover.exitTime = 1f; recover.duration = 0;
+        AssetDatabase.SaveAssets();
+        EditorGUIUtility.PingObject(controller);
+    }
+
+    private static AnimationClip Clip(string name, bool loop, Sprite[] frames, params int[] poses)
+    {
+        var clip = new AnimationClip { name = name, frameRate = name == "Hover" ? 8 : 12 };
+        var keys = new ObjectReferenceKeyframe[poses.Length];
+        for (int i = 0; i < poses.Length; i++)
+            keys[i] = new ObjectReferenceKeyframe { time = i / clip.frameRate, value = frames[poses[i]] };
+        AnimationUtility.SetObjectReferenceCurve(clip,
+            EditorCurveBinding.PPtrCurve("", typeof(SpriteRenderer), "m_Sprite"), keys);
+        var settings = AnimationUtility.GetAnimationClipSettings(clip);
+        settings.loopTime = loop;
+        AnimationUtility.SetAnimationClipSettings(clip, settings);
+        AssetDatabase.CreateAsset(clip, Folder + "/" + name + ".anim");
+        return clip;
+    }
+}

@@ -1,0 +1,2613 @@
+fileFormatVersion: 2
+guid: 200dbd99f1fae421994cab92799a7622
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7521500801380294813
+    second: PlayerGolem_0
+  - first:
+      213: -5771192966414107312
+    second: PlayerGolem_1
+  - first:
+      213: 1395087545394290236
+    second: PlayerGolem_2
+  - first:
+      213: -6750258457251073722
+    second: PlayerGolem_3
+  - first:
+      213: 8564185588543649354
+    second: PlayerGolem_4
+  - first:
+      213: -2072533929564608314
+    second: PlayerGolem_5
+  - first:
+      213: -5806443014300176893
+    second: PlayerGolem_6
+  - first:
+      213: 7252381225671184007
+    second: PlayerGolem_7
+  - first:
+      213: -7900810252468773096
+    second: PlayerGolem_8
+  - first:
+      213: -8185492220006950330
+    second: PlayerGolem_9
+  - first:
+      213: 5130459355212719329
+    second: PlayerGolem_10
+  - first:
+      213: 7290326795177614482
+    second: PlayerGolem_11
+  - first:
+      213: -3264966535437748728
+    second: PlayerGolem_12
+  - first:
+      213: -6633483301529009055
+    second: PlayerGolem_13
+  - first:
+      213: -4182656550344927545
+    second: PlayerGolem_14
+  - first:
+      213: 8017505754217032751
+    second: PlayerGolem_15
+  - first:
+      213: -4559785154693523949
+    second: PlayerGolem_16
+  - first:
+      213: -935666004870027432
+    second: PlayerGolem_17
+  - first:
+      213: 7626285431686853993
+    second: PlayerGolem_18
+  - first:
+      213: 6079036270584769741
+    second: PlayerGolem_19
+  - first:
+      213: 9158811022312578628
+    second: PlayerGolem_20
+  - first:
+      213: -8167685038851026577
+    second: PlayerGolem_21
+  - first:
+      213: 8912009469385312769
+    second: PlayerGolem_22
+  - first:
+      213: -7195522100138422528
+    second: PlayerGolem_23
+  - first:
+      213: -848088320575017328
+    second: PlayerGolem_24
+  - first:
+      213: 6528473081147134085
+    second: PlayerGolem_25
+  - first:
+      213: -4864876714236388838
+    second: PlayerGolem_26
+  - first:
+      213: 8445701516824623638
+    second: PlayerGolem_27
+  - first:
+      213: 8445062809317695766
+    second: PlayerGolem_28
+  - first:
+      213: -8587607602554372400
+    second: PlayerGolem_29
+  - first:
+      213: -6820412745406577998
+    second: PlayerGolem_30
+  - first:
+      213: -8124799090022308219
+    second: PlayerGolem_31
+  - first:
+      213: 7491419952061877585
+    second: PlayerGolem_32
+  - first:
+      213: -6552772563741351771
+    second: PlayerGolem_33
+  - first:
+      213: -8655244845963076080
+    second: PlayerGolem_34
+  - first:
+      213: 2184393569556991502
+    second: PlayerGolem_35
+  - first:
+      213: 8697975861386453320
+    second: PlayerGolem_36
+  - first:
+      213: 5283412665439691038
+    second: PlayerGolem_37
+  - first:
+      213: -3435327556321795613
+    second: PlayerGolem_38
+  - first:
+      213: 5383425902822469037
+    second: PlayerGolem_39
+  - first:
+      213: 943057895889534875
+    second: PlayerGolem_40
+  - first:
+      213: -8378056267636559023
+    second: PlayerGolem_41
+  - first:
+      213: 321335375074791848
+    second: PlayerGolem_42
+  - first:
+      213: 3546109897993352954
+    second: PlayerGolem_43
+  - first:
+      213: 2625442163327032252
+    second: PlayerGolem_44
+  - first:
+      213: 1818734946256551275
+    second: PlayerGolem_45
+  - first:
+      213: 5775735699238621674
+    second: PlayerGolem_46
+  - first:
+      213: -1958652545311997185
+    second: PlayerGolem_47
+  - first:
+      213: 6811041839780195740
+    second: PlayerGolem_48
+  - first:
+      213: 5979389242994471167
+    second: PlayerGolem_49
+  - first:
+      213: 7626446130018403699
+    second: PlayerGolem_50
+  - first:
+      213: -2088163875028409406
+    second: PlayerGolem_51
+  - first:
+      213: 4012781408099450555
+    second: PlayerGolem_52
+  - first:
+      213: -1184609038423235307
+    second: PlayerGolem_53
+  - first:
+      213: -5570759505408652796
+    second: PlayerGolem_54
+  - first:
+      213: 5820151923330159149
+    second: PlayerGolem_55
+  - first:
+      213: -7556520364296443109
+    second: PlayerGolem_56
+  - first:
+      213: -4508649624338026401
+    second: PlayerGolem_57
+  - first:
+      213: 8753956453346550750
+    second: PlayerGolem_58
+  - first:
+      213: 2170418766011281344
+    second: PlayerGolem_59
+  - first:
+      213: -7679502853381805848
+    second: PlayerGolem_60
+  - first:
+      213: 9049094782295516389
+    second: PlayerGolem_61
+  - first:
+      213: 5400772243940149898
+    second: PlayerGolem_62
+  - first:
+      213: -310871798912339756
+    second: PlayerGolem_63
+  - first:
+      213: -4591588841264169664
+    second: PlayerGolem_64
+  - first:
+      213: -7648546666523542999
+    second: PlayerGolem_65
+  - first:
+      213: -8158325618002859589
+    second: PlayerGolem_66
+  - first:
+      213: 6898692422725151109
+    second: PlayerGolem_67
+  - first:
+      213: -3396696789724476490
+    second: PlayerGolem_68
+  - first:
+      213: 4839439636504895263
+    second: PlayerGolem_69
+  - first:
+      213: 8252460975094601899
+    second: PlayerGolem_70
+  - first:
+      213: -3650678005594560843
+    second: PlayerGolem_71
+  - first:
+      213: -4700568773023542441
+    second: PlayerGolem_72
+  - first:
+      213: 5480549072266485823
+    second: PlayerGolem_73
+  - first:
+      213: 7140643242865904275
+    second: PlayerGolem_74
+  - first:
+      213: -3218531131747768358
+    second: PlayerGolem_75
+  - first:
+      213: 5896248765567271386
+    second: PlayerGolem_76
+  - first:
+      213: 7474033084042564595
+    second: PlayerGolem_77
+  - first:
+      213: 6895672228565901700
+    second: PlayerGolem_78
+  - first:
+      213: 2961899913770897168
+    second: PlayerGolem_79
+  - first:
+      213: 7753522211505326137
+    second: PlayerGolem_80
+  - first:
+      213: -2379185195737472474
+    second: PlayerGolem_81
+  - first:
+      213: -8684553964116126137
+    second: PlayerGolem_82
+  - first:
+      213: -3590688908749246228
+    second: PlayerGolem_83
+  - first:
+      213: -3559551532413612007
+    second: PlayerGolem_84
+  - first:
+      213: -8670614629045571804
+    second: PlayerGolem_85
+  - first:
+      213: -3835091395781806687
+    second: PlayerGolem_86
+  - first:
+      213: 8716008258608422674
+    second: PlayerGolem_87
+  - first:
+      213: -5629966964656278242
+    second: PlayerGolem_88
+  - first:
+      213: -3283990884482199633
+    second: PlayerGolem_89
+  - first:
+      213: -7144562386004422360
+    second: PlayerGolem_90
+  - first:
+      213: 2228581298543427219
+    second: PlayerGolem_91
+  - first:
+      213: 7049653786038312578
+    second: PlayerGolem_92
+  - first:
+      213: 6511939935393119175
+    second: PlayerGolem_93
+  - first:
+      213: 994677724950275745
+    second: PlayerGolem_94
+  - first:
+      213: -3122618422215186092
+    second: PlayerGolem_95
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PlayerGolem_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 932
+        width: 89
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d90a614d02db16860800000000000000
+      internalID: 7521500801380294813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1310
+        height: 1192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d77aaf29a98efa0800000000000000
+      internalID: -5771192966414107312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_2
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 1184
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e5cc52bb85c5310800000000000000
+      internalID: 1395087545394290236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_3
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 1182
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641397192b34252a0800000000000000
+      internalID: -6750258457251073722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1165
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a46f9a3fa691ad670800000000000000
+      internalID: 8564185588543649354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_5
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 1174
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c86b5f2f51ec33e0800000000000000
+      internalID: -2072533929564608314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_6
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1074
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ee614a7de5b6fa0800000000000000
+      internalID: -5806443014300176893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_7
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1058
+        width: 27
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ec7dbcc42a5a460800000000000000
+      internalID: 7252381225671184007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_8
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 1052
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f95d78feeaa5290800000000000000
+      internalID: -7900810252468773096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_9
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 1050
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a13cac13a476e80800000000000000
+      internalID: -8185492220006950330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_10
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 1054
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4a80ae99d033740800000000000000
+      internalID: 5130459355212719329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_11
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1018
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29cd21b28917c2560800000000000000
+      internalID: 7290326795177614482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_12
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 1018
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806f1bb0c3280b2d0800000000000000
+      internalID: -3264966535437748728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_13
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 1014
+        width: 45
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 164c0ec351221f3a0800000000000000
+      internalID: -6633483301529009055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_14
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 993
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c6da33370834f5c0800000000000000
+      internalID: -4182656550344927545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_15
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 987
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ca1c04107e34f60800000000000000
+      internalID: 8017505754217032751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_16
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 811
+        width: 67
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31694628f8368b0c0800000000000000
+      internalID: -4559785154693523949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_17
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 897
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8572057d9b8d303f0800000000000000
+      internalID: -935666004870027432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_18
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 908
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9657e6fb13206d960800000000000000
+      internalID: 7626285431686853993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 814
+        width: 5
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dccabeca7431d5450800000000000000
+      internalID: 6079036270584769741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_20
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 821
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e9fdd6912aa1f70800000000000000
+      internalID: 9158811022312578628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_21
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 841
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61130e3bbd86ae80800000000000000
+      internalID: -8167685038851026577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_22
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 827
+        width: 27
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10a01a10561ddab70800000000000000
+      internalID: 8912009469385312769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_23
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 823
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00fc6cff5ce542c90800000000000000
+      internalID: -7195522100138422528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_24
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 791
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ee7f17a2cfa34f0800000000000000
+      internalID: -848088320575017328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 720
+        width: 27
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580997f8dabc99a50800000000000000
+      internalID: 6528473081147134085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_26
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 752
+        width: 22
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1aded3576c7c7cb0800000000000000
+      internalID: -4864876714236388838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_27
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 670
+        width: 41
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a3f4548c8253570800000000000000
+      internalID: 8445701516824623638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_28
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 769
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6116e3791e3e23570800000000000000
+      internalID: 8445062809317695766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_29
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 697
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de7d437260b2d880800000000000000
+      internalID: -8587607602554372400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_30
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 712
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b28e708eb60951a0800000000000000
+      internalID: -6820412745406577998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_31
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 698
+        width: 9
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586adcf464aee3f80800000000000000
+      internalID: -8124799090022308219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_32
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 659
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d0ce151ced6f760800000000000000
+      internalID: 7491419952061877585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_33
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 694
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a065444210ef05a0800000000000000
+      internalID: -6552772563741351771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 618
+        width: 51
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01e17588ba462e780800000000000000
+      internalID: -8655244845963076080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_35
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 671
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e871bc066805e10800000000000000
+      internalID: 2184393569556991502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_36
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 671
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841acda46fa65b870800000000000000
+      internalID: 8697975861386453320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_37
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 647
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e11255593d3725940800000000000000
+      internalID: 5283412665439691038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_38
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 598
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e12456e9c34350d0800000000000000
+      internalID: -3435327556321795613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 495
+        width: 11
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dadae540655c5ba40800000000000000
+      internalID: 5383425902822469037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_40
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 537
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9f7f17e82a661d00800000000000000
+      internalID: 943057895889534875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_41
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 542
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153b943a63a2bbb80800000000000000
+      internalID: -8378056267636559023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_42
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 487
+        width: 75
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1991532dc957400800000000000000
+      internalID: 321335375074791848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_43
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 525
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af6f3640a20563130800000000000000
+      internalID: 3546109897993352954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 380
+        width: 17
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbbd073ccb17f6420800000000000000
+      internalID: 2625442163327032252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_45
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 485
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6df53c2cc17d3910800000000000000
+      internalID: 1818734946256551275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_46
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 490
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae119ad6409872050800000000000000
+      internalID: 5775735699238621674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_47
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 485
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2834e23e771d4e0800000000000000
+      internalID: -1958652545311997185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_48
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 426
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9deb62877ea58e50800000000000000
+      internalID: 6811041839780195740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_49
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 463
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff03a7a16de0bf250800000000000000
+      internalID: 5979389242994471167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_50
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 461
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 375466e395496d960800000000000000
+      internalID: 7626446130018403699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_51
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 459
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c3e02ce40a5503e0800000000000000
+      internalID: -2088163875028409406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_52
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 457
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe3f071e6340b730800000000000000
+      internalID: 4012781408099450555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_53
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 444
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515e01b1b5c6f8fe0800000000000000
+      internalID: -1184609038423235307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_54
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 436
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a8cf6bebfa0b2b0800000000000000
+      internalID: -5570759505408652796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_55
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 398
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2296e8765555c050800000000000000
+      internalID: 5820151923330159149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_56
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 390
+        width: 21
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1bea1cc3c8d12790800000000000000
+      internalID: -7556520364296443109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_57
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 411
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5032a4fd0f0e61c0800000000000000
+      internalID: -4508649624338026401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_58
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 314
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed3a5fc830d4c7970800000000000000
+      internalID: 8753956453346550750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_59
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 307
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cfa1f94e50ee1e10800000000000000
+      internalID: 2170418766011281344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_60
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 257
+        width: 57
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e82494b7dcec6590800000000000000
+      internalID: -7679502853381805848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_61
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 293
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4a095a2c7d49d70800000000000000
+      internalID: 9049094782295516389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_62
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 278
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a87d8cdb563fa40800000000000000
+      internalID: 5400772243940149898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_63
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 198
+        width: 97
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0b427febf8fabf0800000000000000
+      internalID: -310871798912339756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_64
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 288
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d3dc1b6466740c0800000000000000
+      internalID: -4591588841264169664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_65
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 268
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92abddd9457ead590800000000000000
+      internalID: -7648546666523542999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_66
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 272
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb968f8331ec7ce80800000000000000
+      internalID: -8158325618002859589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_67
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 266
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 589263725341dbf50800000000000000
+      internalID: 6898692422725151109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_68
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 258
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb43c624428cd0d0800000000000000
+      internalID: -3396696789724476490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_69
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 250
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1fd1dd75b4292340800000000000000
+      internalID: 4839439636504895263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_70
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 262
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8994f8881a68270800000000000000
+      internalID: 8252460975094601899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_71
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 212
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6643f22bf265dc0800000000000000
+      internalID: -3650678005594560843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_72
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 200
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75353a90b9934ceb0800000000000000
+      internalID: -4700568773023542441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_73
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 151
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f306a821852de0c40800000000000000
+      internalID: 5480549072266485823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_74
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 145
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ac0d65239a81360800000000000000
+      internalID: 7140643242865904275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_75
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 106
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad763a9fcfa7553d0800000000000000
+      internalID: -3218531131747768358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_76
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 85
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad109fa330fa3d150800000000000000
+      internalID: 5896248765567271386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_77
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 72
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3dfd5ad7919b760800000000000000
+      internalID: 7474033084042564595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_78
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 54
+        width: 5
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48162376b5952bf50800000000000000
+      internalID: 6895672228565901700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_79
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 54
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f039c5748ca1920800000000000000
+      internalID: 2961899913770897168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_80
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 54
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93840e61f5b0a9b60800000000000000
+      internalID: 7753522211505326137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_81
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 54
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62223318baf6bfed0800000000000000
+      internalID: -2379185195737472474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_82
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 54
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 746d520be244a7780800000000000000
+      internalID: -8684553964116126137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_83
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 54
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0f017367f4b2ec0800000000000000
+      internalID: -3590688908749246228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_84
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 6
+        width: 69
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9101ac69dbee99ec0800000000000000
+      internalID: -3559551532413612007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_85
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 51
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fee6b0fe9cba780800000000000000
+      internalID: -8670614629045571804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_86
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 33
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a5b449d1b407cac0800000000000000
+      internalID: -3835091395781806687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_87
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 23
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21fd9b1f45b75f870800000000000000
+      internalID: 8716008258608422674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_88
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 18
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e157a7edfd65ed1b0800000000000000
+      internalID: -5629966964656278242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_89
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 7
+        width: 67
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf41dc90bbec62d0800000000000000
+      internalID: -3283990884482199633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_90
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 19
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821d69a0d5a69dc90800000000000000
+      internalID: -7144562386004422360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_91
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 7
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e72cc22e28dee10800000000000000
+      internalID: 2228581298543427219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_92
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 7
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e1d4a84c665d160800000000000000
+      internalID: 7049653786038312578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_93
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 8
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb79c79ede0f5a50800000000000000
+      internalID: 6511939935393119175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_94
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 7
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6a7adee1ecdcd00800000000000000
+      internalID: 994677724950275745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerGolem_95
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 0
+        width: 33
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459e5ced61b3aa4d0800000000000000
+      internalID: -3122618422215186092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PlayerGolem_0: 7521500801380294813
+      PlayerGolem_1: -5771192966414107312
+      PlayerGolem_10: 5130459355212719329
+      PlayerGolem_11: 7290326795177614482
+      PlayerGolem_12: -3264966535437748728
+      PlayerGolem_13: -6633483301529009055
+      PlayerGolem_14: -4182656550344927545
+      PlayerGolem_15: 8017505754217032751
+      PlayerGolem_16: -4559785154693523949
+      PlayerGolem_17: -935666004870027432
+      PlayerGolem_18: 7626285431686853993
+      PlayerGolem_19: 6079036270584769741
+      PlayerGolem_2: 1395087545394290236
+      PlayerGolem_20: 9158811022312578628
+      PlayerGolem_21: -8167685038851026577
+      PlayerGolem_22: 8912009469385312769
+      PlayerGolem_23: -7195522100138422528
+      PlayerGolem_24: -848088320575017328
+      PlayerGolem_25: 6528473081147134085
+      PlayerGolem_26: -4864876714236388838
+      PlayerGolem_27: 8445701516824623638
+      PlayerGolem_28: 8445062809317695766
+      PlayerGolem_29: -8587607602554372400
+      PlayerGolem_3: -6750258457251073722
+      PlayerGolem_30: -6820412745406577998
+      PlayerGolem_31: -8124799090022308219
+      PlayerGolem_32: 7491419952061877585
+      PlayerGolem_33: -6552772563741351771
+      PlayerGolem_34: -8655244845963076080
+      PlayerGolem_35: 2184393569556991502
+      PlayerGolem_36: 8697975861386453320
+      PlayerGolem_37: 5283412665439691038
+      PlayerGolem_38: -3435327556321795613
+      PlayerGolem_39: 5383425902822469037
+      PlayerGolem_4: 8564185588543649354
+      PlayerGolem_40: 943057895889534875
+      PlayerGolem_41: -8378056267636559023
+      PlayerGolem_42: 321335375074791848
+      PlayerGolem_43: 3546109897993352954
+      PlayerGolem_44: 2625442163327032252
+      PlayerGolem_45: 1818734946256551275
+      PlayerGolem_46: 5775735699238621674
+      PlayerGolem_47: -1958652545311997185
+      PlayerGolem_48: 6811041839780195740
+      PlayerGolem_49: 5979389242994471167
+      PlayerGolem_5: -2072533929564608314
+      PlayerGolem_50: 7626446130018403699
+      PlayerGolem_51: -2088163875028409406
+      PlayerGolem_52: 4012781408099450555
+      PlayerGolem_53: -1184609038423235307
+      PlayerGolem_54: -5570759505408652796
+      PlayerGolem_55: 5820151923330159149
+      PlayerGolem_56: -7556520364296443109
+      PlayerGolem_57: -4508649624338026401
+      PlayerGolem_58: 8753956453346550750
+      PlayerGolem_59: 2170418766011281344
+      PlayerGolem_6: -5806443014300176893
+      PlayerGolem_60: -7679502853381805848
+      PlayerGolem_61: 9049094782295516389
+      PlayerGolem_62: 5400772243940149898
+      PlayerGolem_63: -310871798912339756
+      PlayerGolem_64: -4591588841264169664
+      PlayerGolem_65: -7648546666523542999
+      PlayerGolem_66: -8158325618002859589
+      PlayerGolem_67: 6898692422725151109
+      PlayerGolem_68: -3396696789724476490
+      PlayerGolem_69: 4839439636504895263
+      PlayerGolem_7: 7252381225671184007
+      PlayerGolem_70: 8252460975094601899
+      PlayerGolem_71: -3650678005594560843
+      PlayerGolem_72: -4700568773023542441
+      PlayerGolem_73: 5480549072266485823
+      PlayerGolem_74: 7140643242865904275
+      PlayerGolem_75: -3218531131747768358
+      PlayerGolem_76: 5896248765567271386
+      PlayerGolem_77: 7474033084042564595
+      PlayerGolem_78: 6895672228565901700
+      PlayerGolem_79: 2961899913770897168
+      PlayerGolem_8: -7900810252468773096
+      PlayerGolem_80: 7753522211505326137
+      PlayerGolem_81: -2379185195737472474
+      PlayerGolem_82: -8684553964116126137
+      PlayerGolem_83: -3590688908749246228
+      PlayerGolem_84: -3559551532413612007
+      PlayerGolem_85: -8670614629045571804
+      PlayerGolem_86: -3835091395781806687
+      PlayerGolem_87: 8716008258608422674
+      PlayerGolem_88: -5629966964656278242
+      PlayerGolem_89: -3283990884482199633
+      PlayerGolem_9: -8185492220006950330
+      PlayerGolem_90: -7144562386004422360
+      PlayerGolem_91: 2228581298543427219
+      PlayerGolem_92: 7049653786038312578
+      PlayerGolem_93: 6511939935393119175
+      PlayerGolem_94: 994677724950275745
+      PlayerGolem_95: -3122618422215186092
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: bcacda992b1aa44e982121ec05c7e2b0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7192108815377992251
+    second: EnemyTowerArcher_0
+  - first:
+      213: 11350101459354731
+    second: EnemyTowerArcher_1
+  - first:
+      213: -1946112508732365494
+    second: EnemyTowerArcher_2
+  - first:
+      213: 1404125880729907468
+    second: EnemyTowerArcher_3
+  - first:
+      213: 8088479787932307904
+    second: EnemyTowerArcher_4
+  - first:
+      213: -7133897657032173507
+    second: EnemyTowerArcher_5
+  - first:
+      213: 4078393560329536511
+    second: EnemyTowerArcher_6
+  - first:
+      213: 8025558853330320934
+    second: EnemyTowerArcher_7
+  - first:
+      213: -4232527875528081477
+    second: EnemyTowerArcher_8
+  - first:
+      213: -3066089107133306471
+    second: EnemyTowerArcher_9
+  - first:
+      213: 5074440813695358366
+    second: EnemyTowerArcher_10
+  - first:
+      213: -7586712162139205899
+    second: EnemyTowerArcher_11
+  - first:
+      213: -7223125719192638803
+    second: EnemyTowerArcher_12
+  - first:
+      213: -1770717299835036993
+    second: EnemyTowerArcher_13
+  - first:
+      213: 6367553400837936669
+    second: EnemyTowerArcher_14
+  - first:
+      213: -2753518486343064082
+    second: EnemyTowerArcher_15
+  - first:
+      213: 7716474742649829141
+    second: EnemyTowerArcher_16
+  - first:
+      213: -8122600753016183766
+    second: EnemyTowerArcher_17
+  - first:
+      213: -5061340980243225468
+    second: EnemyTowerArcher_18
+  - first:
+      213: 3635073028860450344
+    second: EnemyTowerArcher_19
+  - first:
+      213: -7381907371782298960
+    second: EnemyTowerArcher_20
+  - first:
+      213: 7795792307406993616
+    second: EnemyTowerArcher_21
+  - first:
+      213: -190472612376939528
+    second: EnemyTowerArcher_22
+  - first:
+      213: -4083741851638998609
+    second: EnemyTowerArcher_23
+  - first:
+      213: 5603669632489544073
+    second: EnemyTowerArcher_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EnemyTowerArcher_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 851
+        width: 306
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c57079432f703c90800000000000000
+      internalID: -7192108815377992251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTowerArcher_1
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 682
+        width: 170
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6446ad6bd2582000800000000000000
+      internalID: 11350101459354731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTowerArcher_2
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 0
+        width: 1002
+        height: 1235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a452018fbf40ef4e0800000000000000
+      internalID: -1946112508732365494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTowerArcher_3
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 867
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01b6d49c057c7310800000000000000
+      internalID: 1404125880729907468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTowerArcher_4
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 937
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c1d1a4338d004070800000000000000
+      internalID: 8088479787932307904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTowerArcher_5
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 866
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d381b90c0ed4ffc90800000000000000
+      internalID: -7133897657032173507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTowerArcher_6
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1079
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3cea9b55d599830800000000000000
+      internalID: 4078393560329536511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTowerArcher_7
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 1092
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ebeb08143806f60800000000000000
+      internalID: 8025558853330320934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTowerArcher_8
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1030
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbfb535725a0345c0800000000000000
+      internalID: -4232527875528081477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTowerArcher_9
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 1083
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 999ef9fa3301375d0800000000000000
+      internalID: -3066089107133306471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTowerArcher_10
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 1082
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e955e06d8090c6640800000000000000
+      internalID: 5074440813695358366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTowerArcher_11
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1100
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe8e821c7596b690800000000000000
+      internalID: -7586712162139205899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTowerArcher_12
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 1148
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daae88b9d6d42cb90800000000000000
+      internalID: -7223125719192638803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTowerArcher_13
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 929
+        width: 31
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba91b95ff52d67e0800000000000000
+      internalID: -1770717299835036993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTowerArcher_14
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 927
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d169641d4181e5850800000000000000
+      internalID: 6367553400837936669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTowerArcher_15
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 918
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5ec03868989c9d0800000000000000
+      internalID: -2753518486343064082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTowerArcher_16
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 712
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 517bae115ec661b60800000000000000
+      internalID: 7716474742649829141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTowerArcher_17
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 625
+        width: 41
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24662886a9b64f80800000000000000
+      internalID: -8122600753016183766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTowerArcher_18
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 505
+        width: 65
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484a971d13182c9b0800000000000000
+      internalID: -5061340980243225468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTowerArcher_19
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 81
+        width: 146
+        height: 411
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82694d909af527230800000000000000
+      internalID: 3635073028860450344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTowerArcher_20
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 468
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b2241c3b523e8990800000000000000
+      internalID: -7381907371782298960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTowerArcher_21
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 180
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d877b9bcc7303c60800000000000000
+      internalID: 7795792307406993616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTowerArcher_22
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 152
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f3f4df0b2e4b5df0800000000000000
+      internalID: -190472612376939528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTowerArcher_23
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 117
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa959aa2c62a357c0800000000000000
+      internalID: -4083741851638998609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyTowerArcher_24
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 97
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 989de2b57db34cd40800000000000000
+      internalID: 5603669632489544073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EnemyTowerArcher_0: -7192108815377992251
+      EnemyTowerArcher_1: 11350101459354731
+      EnemyTowerArcher_10: 5074440813695358366
+      EnemyTowerArcher_11: -7586712162139205899
+      EnemyTowerArcher_12: -7223125719192638803
+      EnemyTowerArcher_13: -1770717299835036993
+      EnemyTowerArcher_14: 6367553400837936669
+      EnemyTowerArcher_15: -2753518486343064082
+      EnemyTowerArcher_16: 7716474742649829141
+      EnemyTowerArcher_17: -8122600753016183766
+      EnemyTowerArcher_18: -5061340980243225468
+      EnemyTowerArcher_19: 3635073028860450344
+      EnemyTowerArcher_2: -1946112508732365494
+      EnemyTowerArcher_20: -7381907371782298960
+      EnemyTowerArcher_21: 7795792307406993616
+      EnemyTowerArcher_22: -190472612376939528
+      EnemyTowerArcher_23: -4083741851638998609
+      EnemyTowerArcher_24: 5603669632489544073
+      EnemyTowerArcher_3: 1404125880729907468
+      EnemyTowerArcher_4: 8088479787932307904
+      EnemyTowerArcher_5: -7133897657032173507
+      EnemyTowerArcher_6: 4078393560329536511
+      EnemyTowerArcher_7: 8025558853330320934
+      EnemyTowerArcher_8: -4232527875528081477
+      EnemyTowerArcher_9: -3066089107133306471
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
